@@ -1,4 +1,3 @@
- HEAD
 Main branch application update
 
 Feature branch application update
