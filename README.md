@@ -1,3 +1,3 @@
- MY FIRST DEVOPS GIT PROJECT 
+Main branch application update
  LEARNING GIT FOR DEVOPS ENGINEERING 
 Learning Git and GitHub for DevOps Engineering.
